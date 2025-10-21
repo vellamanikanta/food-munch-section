@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.logo{
+    height:80px;
+    width:70px;
+}
+#nav-item1{
+    color:#323f4b;
+    font-family:"roboto";
+}
+#nav-item2{
+    color:#323f4b;
+    font-family:"roboto";
+}
+#nav-item3{
+    color:#323f4b;
+    font-family:"roboto";
+}
+#nav-item4{
+    color:#323f4b;
+    font-family:"roboto";
+}
+.banner-section-bg-container{
+    background-image:url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/foodmunch-banner-bg.png");
+    height:100vh;
+    background-size:cover;
+}
+.banner-heading{
+    color:white;
+    font-family:"roboto";
+    font-weight:bold;
+    font-size:45px;
+}
+.banner-caption{
+    color:white;
+    font-family:"roboto";
+    font-size:25px;
+    font-weight:300;
+}
+.custom-view-button{
+    font-family:"roboto";
+    border-width:0px;
+    border-radius:5px;
+    height:50px;
+    width:120px;
+    background-color:#d0b200;
+    color:white;
+   
+
+}
+.custom-order-button{
+    font-family:"roboto";
+    border-width:2px;
+    border-radius:5px;
+    height:50px;
+    width:120px;
+    background-color:transparent;
+    color:#d0b200;
+    border-color:#d0b200;
+    margin-left:10px;
+   
+}
+.wcu-section{
+    background-color:#f9fbfe
+}
+.wcu-heading{
+    color:#323f4b;
+    font-size:35px;
+    font-family:"Roboto";
+    font-weight:bold;
+
+}
+.wcu-description{
+    color:#5a7184;
+    font-size:18px;
+    font-family:"Roboto";
+    font-weight:300;
+}
+.wcu-card{
+    background-color:white;
+    text-align:center;
+    border-width:1px;
+    border-style:solid;
+    border-color:#e5eaf4;
+    border-radius:10px;
+    
+
+}
+.wcu-image{
+    height:90px;
+    width:80px;
+}
+.wcu-title{
+    color:#323f4b;
+    font-family:"roboto";
+    font-size:20px;
+    font-weight:500;
+}
+.wcu-card-description{
+    color:#5a7184;
+    font-family:"roboto";
+    font-weight:300;
+    font-size:15px;
+}
+.offers{
+    font-style:italic;
+    color:black;
+    font-weight:600;
+}
+.exploreMenuSection{
+    background-color:white;
+}
+.exploreMenu-heading{
+    color:#0a2d4a;
+    font-family:"roboto";
+    font-size:30px;
+    font-weight:bold;
+}
+.explore-menu-image{
+    border-radius:16px;
+}
+.explore-menu-image-title{
+    font-size:25px;
+    font-family:"roboto";
+    font-weight:500;
+    color:#0a2d4a;
+
+}
+.explore-menu-card{
+    border-radius:16px;
+}
+.view-all-heading{
+    color:#d0b200;
+    font-family:"roboto";
+    font-weight:500;
+}
+.healthyFoodSection-bg-container{
+    background-color:#f9fbfe;
+}
+.healthy-food-title{
+    color:#0a2d4a;
+    font-size:32px;
+    font-weight:700;
+    font-family:"roboto";
+}
+.healthy-food-description{
+    color:#323f4b;
+    font-size:18px;
+    font-weight:500;
+    font-family:"roboto";
+}
+.healthy-watch-video-button{
+    background-color:#d0b200;
+    color:#f9fbfe;
+    font-family:"roboto";
+    border-width:0px;
+    border-radius:9px;
+    height:37px;
+    width:120px;
+    font-size:14px;
+
+}
+.delivery-payment-section-bg-container{
+    background-color:white;
+
+}
+.delivery-and-pay-heading{
+    color:#0a2d4a;
+    font-size:32px;
+    font-weight:700;
+    font-family:"roboto";
+}
+.delivery-description{
+    color:#323f4b;
+    font-size:18px;
+    font-weight:500;
+    font-family:"roboto";
+}
+.order-now-button{
+    background-color:#d0b200;
+    color:#f9fbfe;
+    font-family:"roboto";
+    border-width:0px;
+    border-radius:9px;
+    height:37px;
+    width:120px;
+    font-size:14px;
+}
+.payment-card-image{
+    height:40px;
+    width:50px;
+    margin-right:40px;
+}
+.thanking-customer-section{
+    background-color:#d0b2001a;
+
+}
+.thanking-you-heading{
+     color:#0a2d4a;
+    font-size:32px;
+    font-weight:700;
+    font-family:"roboto";
+}
+.thaning-you-description{
+    color:#323f4b;
+    font-size:18px;
+    font-weight:500;
+    font-family:"roboto";
+}
+.thank-you-gift-image{
+    width:280px;
+}
+.redeem-gift-button{
+    background-color:#d0b200;
+    color:#f9fbfe;
+    font-family:"roboto";
+    border-width:0px;
+    border-radius:9px;
+    height:37px;
+    width:120px;
+    font-size:14px;
+}
